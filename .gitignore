@@ -47,7 +47,9 @@ access.log
 /cache/
 public/css/user.css
 public/error/
-/plugins/
+/plugins/*
+# Anelf 桥接插件随仓库维护（实体二次开发）
+!/plugins/anelf-bridge/
 /data
 /default/scaffold
 public/scripts/extensions/third-party

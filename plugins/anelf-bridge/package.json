@@ -1,0 +1,7 @@
+{
+  "name": "anelf-bridge",
+  "version": "1.0.0",
+  "description": "让 AnelfAgent 的 AI 以独立身份与酒馆角色对话的桥接插件",
+  "type": "module",
+  "main": "index.js"
+}
